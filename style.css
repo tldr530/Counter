@@ -1,0 +1,83 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: inter;
+}
+
+/* --------------------------------------- */
+
+.main {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+}
+
+.container {
+  width: 600px;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 40px 30px;
+  background-color: rgb(19, 19, 19);
+  border-radius: 20px;
+}
+
+#header {
+  font-size: 36px;
+  font-weight: 600;
+  color: gray;
+}
+
+#count {
+  font-size: 150px;
+  font-weight: 800;
+}
+
+.gray {
+  color: gray;
+}
+
+.green {
+  color: rgb(68, 255, 68);
+}
+
+.red {
+  color: rgb(255, 61, 61);
+}
+
+.buttonContainer {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.button {
+  width: 150px;
+  height: 50px;
+  border-radius: 10px;
+  border: 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.decrease {
+  color: black;
+  background-color: orange;
+}
+
+.increase {
+  color: black;
+  background-color: orange;
+}
+
+.reset {
+  color: white;
+  background-color: rgb(70, 70, 70);
+}
