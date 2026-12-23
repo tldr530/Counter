@@ -1,1 +1,1 @@
-# Function-mini-project
+# DOM/Function: Counter
